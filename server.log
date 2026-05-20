@@ -1,0 +1,9 @@
+============================================
+  FULLTECH PDF SERVICE
+============================================
+  Puerto:       3000
+  URL Base:     http://localhost:3000
+  PDFs:         http://localhost:3000/pdfs/
+  Health:       http://localhost:3000/health
+  Cotización:   http://localhost:3000/cotizacion (POST)
+============================================

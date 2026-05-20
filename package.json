@@ -1,0 +1,23 @@
+{
+  "name": "fulltech-pdf-service",
+  "version": "1.0.0",
+  "description": "Microservicio para generar cotizaciones en PDF para FULLTECH SRL",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": [
+    "fulltech",
+    "pdf",
+    "cotizacion",
+    "puppeteer",
+    "express"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.0",
+    "puppeteer": "^23.0.0"
+  }
+}
